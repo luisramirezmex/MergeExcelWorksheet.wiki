@@ -1,4 +1,4 @@
-# Instructions
+## Instructions
 How to use the Excel macro to merge multiple Excel files into a single one using VBA?
 
 1. Create a C:\MergeExcelTool
